@@ -19,6 +19,7 @@ router.delete('/delete-class/:id', deleteClass)
 
 //ALUNOS
 router.get('/alunos', getAllStudents)
+router.get('/aluno-info/:id', getStudentInfoById)
 router.post('/cadastrar', createStudent)
 router.delete('/delete-student/:id', deleteStudent)
 
