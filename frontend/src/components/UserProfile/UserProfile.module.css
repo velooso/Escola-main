@@ -1,0 +1,43 @@
+.user {
+  width: 13rem;
+  height: 2.5rem;
+  display: flex;
+  font-size: 13px;
+  background-color: white;
+  border-radius: 10px;
+  align-items: center;
+  padding-left: 0.3rem;
+}
+.img{
+  width: 35px;
+  height: 33px;
+  border-radius: 50%;
+}
+
+.name{
+  margin-left: 0.5rem;
+  font-weight: bolder;
+  color: #888888;
+}
+.role{
+  margin-left: 0.5rem;
+  font-size: x-small;
+  color: rgb(81, 166, 223);
+}
+.logoutButton{
+  margin-left: 5rem;
+  display: block;
+  width: 25px;
+  height: 25px;
+  border: none;
+  background: none;
+  font-size: 18px;
+  border-radius: 50%;
+  transition: all 0.2s ease-in;
+}
+.logoutButton:hover{
+  background: red;
+  color: #f3f3f3;
+  cursor: pointer;
+  transform: 0.2s;
+}

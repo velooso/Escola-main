@@ -1,0 +1,29 @@
+.content{
+  display: flex;
+  align-content: center;
+  width: 20rem;
+  justify-content: space-around;
+}
+.floating {
+  /*animation: float 3s ease-in-out infinite;*/
+  color: rgb(228, 214, 21);
+}
+
+
+@keyframes float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .content{
+    display: none;
+  }
+}

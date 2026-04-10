@@ -1,0 +1,17 @@
+.title {
+  height: 3rem;
+  color: #162cacff;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  font-size: 2rem;
+  padding-left: 1rem;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.subtitle{
+  color: #201c1c59;
+  margin-bottom: 1rem;
+}
